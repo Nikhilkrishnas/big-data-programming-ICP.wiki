@@ -8,6 +8,8 @@
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP1/1.JPG)
 
+- Here, we load the given two data sets into the hadoop system. We initially create a directory to load them into it.
+
 
 ## 2.Use the secondfile,Append it to the first file
 
@@ -17,6 +19,8 @@
 ## 3.Visualize file with Hue
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP1/3.JPG)
+
+- We use the Hadoop user experience to display the data.
 
 ## 4.View the first and last lines(approximately 5) of merged dataset using appropriate hdfs commands
 
