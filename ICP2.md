@@ -1,6 +1,6 @@
 Name – Nikhil Shravan Krishna Sanka
 
-Class ID – 34
+Class ID – 25
 
 Objective – The main objective of this programming is to
 1. To count the frequency of words in the given input with the Map-Reduce Algorithm.
