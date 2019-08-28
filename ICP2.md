@@ -2,13 +2,13 @@
 
 ## Class ID – 25
 
-## Objective – 
+## Objective :
 
 -The main objective of this programming is to
 1. To count the frequency of words in the given input with the Map-Reduce Algorithm.
 2. To count the frequency of words given in a text file that starts with letter ‘a’.
 
-## Configurations –
+## Configurations :
 
 1. Create a new file and add the JAR files using the following steps.
 *create new java project &gt; Add external libraries &gt; usr &gt; lib &gt; Hadoop (All Hadoop libraries)
@@ -17,7 +17,7 @@
 2. Export the project as JAR file using following steps
 *Rightclick on ProjectName &gt; Export &gt; java &gt; jar file&gt; browse &gt; finish.
 
-## Feature Steps –
+## Feature Steps :
 
 ## Case 1:
 
@@ -27,12 +27,12 @@ taken and key pairs are formed. The Key pairs are given to the reducer function.
 the words are shuffled, Word Count is done. The output is the frequency of the words repeated in the
 input.
 
-## Input given –
+## Input given :
 
 A text file has been provided as the input by the instructor.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/12i.JPG))
 
-## Output-
+## Output :
 
 - In the output all the words are represented in the form of key-value pairs. Each word and the total number of times that 
   word has been repeated will be shown in the output.
@@ -46,12 +46,12 @@ A text file has been provided as the input by the instructor.
  ‘a’ is present as the starting letter. If the letter ‘a’ is found, all those words form a Key-Value pair. In the Reducer 
  function, the words are shuffled, Word Count is done and output is displayed.
 
-## Inputs given –
+## Inputs given :
 
 - The same input text file that we use for the first task will be used here.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/12i.JPG)
 
-## Output-
+## Output :
 
 - The letters starting with 'a' or 'A' will be displayed in the output along with the count of total number of times those 
   words have been repeated.
@@ -63,18 +63,18 @@ A text file has been provided as the input by the instructor.
  out the prime numbers and display it once. We used the prime number algorithm and given the input file. The output 
  produced displays the prime numbers from the input file each repeated once.
 
-## CODE-
+## CODE :
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/pl.JPG)
 
-## Input:-
+## Input:
 
 - A text file with a set of numbers will be given as input.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/pi.JPG)
 
 
-## Output-
+## Output :
 
 - The prime numbers have been displayed once each in the output. 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/po.png)
