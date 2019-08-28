@@ -30,35 +30,46 @@ input.
 ## Input given –
 
 A text file has been provided as the input by the instructor.
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/input)
-
-## CODE -
-
-
+![](![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/12i.JPG))
 
 ## Output-
 
+- In the output all the words are represented in the form of key-value pairs. Each word and the total number of times that 
+  word has been repeated will be shown in the output.
+
 ## Case 2:
 
-This is similar to Case -1, but here the frequency of words starting with letter ‘a’ is counted. We have
-Mapper and Reducer functions. In the Mapper functions, all the words are checked whether the letter
-‘a’ is present as the starting letter. If the letter ‘a’ is found, all those words form a Key-Value pair. In the Reducer function, the words are shuffled, Word Count is done and output is displayed.
+-This is similar to Case -1, but here the frequency of words starting with letter ‘a’ is counted. We have
+ Mapper and Reducer functions. In the Mapper functions, all the words are checked whether the letter
+ ‘a’ is present as the starting letter. If the letter ‘a’ is found, all those words form a Key-Value pair. In the Reducer 
+ function, the words are shuffled, Word Count is done and output is displayed.
 
 ## Inputs given –
 
 - The same input text file that we use for the first task will be used here.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/12i.JPG)
 
+## Output-
 
+- The letters starting with 'a' or 'A' will be displayed in the output along with the count of total number of times those 
+  words have been repeated.
 
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/2o.JPG)
 ## Case 3:(BONUS)
 
-In this case we create an input file with a set of numbers as numbers.txt file. We use the wordcount program to filter out the prime numbers and display it once. We used the prime number algorithm and given the input file. The output produced displays the prime numbers from the input file each repeated once.
+-In this case we create an input file with a set of numbers as numbers.txt file. We use the wordcount program to filter 
+ out the prime numbers and display it once. We used the prime number algorithm and given the input file. The output 
+ produced displays the prime numbers from the input file each repeated once.
 
+## CODE-
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/pl.JPG)
 
 ## Input:-
 
 - A text file with a set of numbers will be given as input.
 
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/pi.JPG)
 
 
 ## Output-
