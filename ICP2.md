@@ -37,6 +37,8 @@ A text file has been provided as the input by the instructor.
 - In the output all the words are represented in the form of key-value pairs. Each word and the total number of times that 
   word has been repeated will be shown in the output.
 
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/output1%20icp2%20bdp.JPG)
+
 ## Case 2:
 
 -This is similar to Case -1, but here the frequency of words starting with letter ‘a’ is counted. We have
