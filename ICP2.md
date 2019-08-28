@@ -30,7 +30,7 @@ input.
 ## Input given –
 
 A text file has been provided as the input by the instructor.
-![](![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/12i.JPG))
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/12i.JPG))
 
 ## Output-
 
