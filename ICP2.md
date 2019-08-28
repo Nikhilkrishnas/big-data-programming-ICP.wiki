@@ -26,12 +26,12 @@ Input given –
 Output-
 
 Case 2:
-This is similar to Case -1, but here the frequency of words with letter ‘a’ is counted. We have
+This is similar to Case -1, but here the frequency of words starting with letter ‘a’ is counted. We have
 Mapper and Reducer functions. In the Mapper functions, all the words are checked whether the letter
-
-‘a’ is present. If the letter ‘a’ is found, all those words form a Key-Value pair. In the Reducer function, the
-words are shuffled, Word Count is done and output is displayed.
+‘a’ is present as the starting letter. If the letter ‘a’ is found, all those words form a Key-Value pair. In the Reducer function, the words are shuffled, Word Count is done and output is displayed.
 
 Inputs given –
 
+Case 3:(BONUS)
+In this case we create an input file with a set of numbers as numbers.txt file. We use the wordcount program to filter out the
 Output-
