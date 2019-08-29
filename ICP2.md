@@ -57,6 +57,8 @@ A text file has been provided as the input by the instructor.
   words have been repeated.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/2o.JPG)
+
+
 ## Case 3:(BONUS)
 
 -In this case we create an input file with a set of numbers as numbers.txt file. We use the wordcount program to filter 
