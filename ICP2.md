@@ -75,6 +75,8 @@ A text file has been provided as the input by the instructor.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/pi.JPG)
 
+## Execution :
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/icp%202%20bdp/pe.JPG)
 
 ## Output :
 
