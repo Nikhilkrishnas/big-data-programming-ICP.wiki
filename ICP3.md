@@ -1,5 +1,5 @@
 ## Name : Nikhil Shravan Krishna Sanka
-## #Class ID : 25
+## Class ID : 25
 
 ## Aim :
 Create a Map Reduce Program to implement Matrix Multiplication of 2 matrices.
