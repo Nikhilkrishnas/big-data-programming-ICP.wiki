@@ -11,9 +11,11 @@ Create a Map Reduce Program to implement Matrix Multiplication of 2 matrices.
 4. In Reducer function, the matrix multiplication function is performed and the output matrix p is generated.
 
 ## Input :
+-Here are the two matrices(M and N matrices) which we are giving as input.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP3/Matrixmultiplication/Matrixmultiplication/icp3_1.JPG)
 
 ## Output :
+-Here is the output we get after the matrix multiplication.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP3/Matrixmultiplication/Matrixmultiplication/icp3_2.JPG)
 
 ## References :
