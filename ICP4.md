@@ -60,20 +60,36 @@
 ## PART-3
 
 ## Question-1
-a) Creating the "movies" table with the columns "movieid, title and genre".
+
+## a) Creating the "movies" table with the columns "movieid, title and genre".
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivemovies1-1.PNG)
 
-b) Loading the data from the data set into the "movies" table.
+## b) Loading the data from the data set into the "movies" table.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivemovies1-2.PNG)
 
-c) Creating the "ratings" table with the columns "userId, movieid, rating, timestamp".
+## c) Creating the "ratings" table with the columns "userId, movieid, rating, timestamp".
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveratings1-1.PNG)
 
-d) Loading the data from the data set into the "ratings" table.
+## d) Loading the data from the data set into the "ratings" table.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveratings1-2.PNG)
 
-e) Creating the "users" table with the columns "user_id, gender, occupation, zip_code".
+## e) Creating the "users" table with the columns "user_id, gender, occupation, zip_code".
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveusers1-1.PNG)
 
-f) Loading the data from the data set into the "users" table.
+## f) Loading the data from the data set into the "users" table.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveusers1-2.PNG) 
+
+## Question-2
+
+## Listing all the movies which have the genre “Action” and “Drama”.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivequestion2.PNG)
+
+## Question-3
+
+## Listing the movie ids of all movies which has rating equal to 5.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivequestion3.PNG)
+
+## Question-4
+
+## The top 11 average rated "Action" movies with descending order of rating.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivequestion4.PNG)
