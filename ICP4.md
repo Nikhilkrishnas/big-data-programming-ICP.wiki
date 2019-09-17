@@ -33,3 +33,26 @@
 
 ## 6. Listing all the distributors who have this difference, along with the year and the difference which they have in that year.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-6.PNG)
+
+## PART-2
+
+1. Creating the OLYMPICS table in Hive.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-1.PNG)
+
+2. Loading the given data set into the "OLYMPICS" table.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-2.PNG)
+
+3. Listing the total number of medals won by each country in swimming using the data set.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-3.PNG)
+
+4. Displaying the number of medals won by India year wise.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-4.PNG)
+
+5. Finding the total number of medals each country won and displaying the name along with the total number of medals.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-5.PNG)
+
+6. Finding the total number of gold medals each country won.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-6.PNG)
+
+7. Displaying the country names that got medals for shooting based on year wise classification.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-7.PNG)
