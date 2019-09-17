@@ -16,8 +16,21 @@
 ## PART-1
 
 1. Creation of **petrol** table in Hive.
-https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-1.PNG
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-1.PNG)
 
 2. Loading the given data set into the **petrol** table.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-2.PNG)
  
+3. Finding the total amount of petrol in volume sold by every distributor.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-3.PNG)
+
+4. Getting the data of the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in 
+   volume by them individually.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-4.PNG)
+
+5. Finding real life 10 distributors name who sold petrol in the least amount.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-5.PNG)
+
+6. Listing all the distributors who have this difference, along with the year and the difference which they have in that 
+   year.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-6.PNG)
