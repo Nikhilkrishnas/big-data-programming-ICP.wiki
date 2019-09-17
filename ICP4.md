@@ -31,7 +31,7 @@
 ## 5. Finding real life 10 distributors name who sold petrol in the least amount.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-5.PNG)
 
-## 6. Listing all the distributors who have this difference, along with the year and the difference which they have in that year.
+## 6. List of all the distributors who have this difference, along with the year and the difference which they have in that year.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-6.PNG)
 
 ## PART-2
@@ -42,7 +42,7 @@
 ## 2. Loading the given data set into the "OLYMPICS" table.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-2.PNG)
 
-## 3. Listing the total number of medals won by each country in swimming using the data set.
+## 3. List of the total number of medals won by each country in swimming using the data set.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-3.PNG)
 
 ## 4. Displaying the number of medals won by India year wise.
@@ -81,12 +81,12 @@
 
 ## Question-2
 
-## Listing all the movies which have the genre “Action” and “Drama”.
+## List of all the movies which have the genre “Action” and “Drama”.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivequestion2.PNG)
 
 ## Question-3
 
-## Listing the movie ids of all movies which has rating equal to 5.
+## List of the movie ids of all movies which has rating equal to 5.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivequestion3.PNG)
 
 ## Question-4
