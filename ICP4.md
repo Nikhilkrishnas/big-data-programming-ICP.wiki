@@ -56,3 +56,24 @@
 
 ## 7. Displaying the country names that got medals for shooting based on year wise classification.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveolympics1-7.PNG)
+
+## PART-3
+
+## Question-1
+a) Creating the "movies" table with the columns "movieid, title and genre".
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivemovies1-1.PNG)
+
+b) Loading the data from the data set into the "movies" table.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivemovies1-2.PNG)
+
+c) Creating the "ratings" table with the columns "userId, movieid, rating, timestamp".
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveratings1-1.PNG)
+
+d) Loading the data from the data set into the "ratings" table.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveratings1-2.PNG)
+
+e) Creating the "users" table with the columns "user_id, gender, occupation, zip_code".
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveusers1-1.PNG)
+
+f) Loading the data from the data set into the "users" table.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hiveusers1-2.PNG) 
