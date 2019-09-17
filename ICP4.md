@@ -24,8 +24,7 @@
 ## 3. Finding the total amount of petrol in volume sold by every distributor.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-3.PNG)
 
-## 4. Getting the data of the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in 
-   volume by them individually.
+## 4. Getting the data of the top 10 distributors ID’s for selling petrol and also displaying the amount of petrol sold in volume by them individually.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP4/hivepetrol1-4.PNG)
 
 ## 5. Finding real life 10 distributors name who sold petrol in the least amount.
