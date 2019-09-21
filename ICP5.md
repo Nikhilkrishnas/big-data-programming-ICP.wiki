@@ -13,22 +13,24 @@ Class ID : 22
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/1.JPG)
 
-* Create a table 'acad' and insert values into it.
+* Showing databases
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/2.JPG)
 
 
-* The output of the table is as below.
+
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/3.JPG)
 
 
 
-* Importing the table into HDFS.
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/4.JPG)
 
 
 
 * Listing the files on the Hadoop file system.
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/5.JPG)
 
 
