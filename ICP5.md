@@ -60,37 +60,25 @@ Showing the output in HUE
 
 ## Part 2 
 * Start hive
-* Create table list2 in mySQL.
+* Create table 'empl' in mySQL.
 
-* Import the part2 table from mySQL to hive.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/icp5-1-4.PNG)
 
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/1.JPG)
+Displaying the table in mysql
 
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/icp5-1-5.PNG)
 
-* Show and describe tables.
+Importing from mysql to hive
 
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/1.JPG)
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/icp5-1-6.PNG)
 
-* Display the table part2.
+Displaying it in HDFS
 
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/2.JPG)
-* Create a table 'emp' in hive, and load the data from acad table.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/icp5-1-9.PNG)
 
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/3.JPG)
+Showing it in HUE
 
-* Use the hadoop ls command to find the location of the emp table.
-
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/4.JPG)
-
-* Create another table 'empNew' to be used as target table.
-
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/5.JPG)
-
-* Export the table from hive to mySQL using sqoop to empNew.
-
-
-
-* Display the exported table empNew.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part2/icp5-1-10.PNG)
 
 
 
