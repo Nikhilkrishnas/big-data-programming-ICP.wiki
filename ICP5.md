@@ -1,6 +1,6 @@
 Name : Nikhil Shravan Krishna Sanka
 
-Class ID : 23
+Class ID : 22
 
 ### Aim : 
 1. Install Sqoop.
@@ -17,48 +17,50 @@ Class ID : 23
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/2.JPG)
 
-
-
+ 
+Creating the table 'acad' and inserting the values into that table
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/3.JPG)
 
 
-
+Importing the table from Relational Database to Hive By connecting using JDBC driver providing username and password 
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/4.JPG)
 
 
 
-* Listing the files on the Hadoop file system.
+* Listing the files on the Hadoop file system with the default directory location.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/5.JPG)
 
 
 
-* Importing into target directory.
+* Importing into target directory i.e result (MYSQL to Hadoop)
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/6.JPG)
 
 
+Showing the output in HUE
 
-* Creating a table employee.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/7.JPG)
 
 
 
-* Export the table employee from Hadoop file system to mySQL.
+* Export the table acad from Hadoop file system to mySQL.
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/8.JPG)
 
 
 
-* Display the employee table.
+* Display the 'acad' table in MYSQL.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part1/9.JPG)
 
 
-***
+
 ## Part 2 
 * Start hive
-* Create table part2 in mySQL.
+* Create table list2 in mySQL.
 
 * Import the part2 table from mySQL to hive.
 
