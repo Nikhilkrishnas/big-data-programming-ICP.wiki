@@ -96,10 +96,11 @@ Showing it in HUE
 
 * Command and its respective result to perform statistics on the data.
 
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part3/8.JPG)
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part3/9.JPG)
+
 
 ** Command and output to identify patterns.
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part3/9.JPG)
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part3/8.JPG)
 
 
 
