@@ -96,29 +96,24 @@ Showing the output in HUE
 
 ***
 ## Part 3
-* I am first creating a SQL table part3, and loading the shakespeare.txt data into the table.
+* I am first creating a SQL table files, and loading the shakespeare.txt data into the table.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part3/6.JPG)
 
-* Now I shall import the part3 table into the hive.
-
-
-* Show tables command results shows that the part3 is imported successfully into hive.
-
-
-
-* In order to perform statistics, wordcount and to identify patterns, first we need to create a table wordcount from shakespeare.txt file.
+ Command and the output to perform wordcount on the data.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part3/7.JPG)
+
+* In order to perform statistics, wordcount and to identify patterns, first we need to create a table wordcount from shakespeare.txt file.
 
 * Command and its respective result to perform statistics on the data.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part3/8.JPG)
 
-* Command and the output to perform wordcount on the data.
+** Command and output to identify patterns.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP5/Documentation/part3/9.JPG)
 
-* Command and output to identify patterns.
+
 
 
 ***
