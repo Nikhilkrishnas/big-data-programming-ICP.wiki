@@ -38,10 +38,10 @@
 
 ## Procedure :
 
-1.Creating Instance directory and creating collection for books.
-2.Edit the documents tab with the raw file for Books csv as follows.
-3.Check if the values are correctly reflected.
-4.All data of books dataset will be loaded.
+1. Creating Instance directory and creating collection for books.
+2. Edit the documents tab with the raw file for Books csv as follows.
+3. Check if the values are correctly reflected.
+4. All data of books dataset will be loaded.
 
 ### Loading the books dataset into Solr.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-books-1.PNG)
