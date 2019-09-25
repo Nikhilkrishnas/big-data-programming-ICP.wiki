@@ -34,5 +34,31 @@
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-films-Q5.PNG)
 
 
+## Part 2 : Books dataset
+
+## Procedure :
+
+1.Creating Instance directory and creating collection for books.
+2.Edit the documents tab with the raw file for Books csv as follows.
+3.Check if the values are correctly reflected.
+4.All data of books dataset will be loaded.
+
+### Loading the books dataset into Solr.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-books-1.PNG)
+
+### Query-1: To retrieve the books data with the author name Isaac Asimov.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-books-Q1.PNG)
+
+### Query-2: To retrieve the books information keeping the genre and stock availability filters.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-books-Q2.PNG) 
+
+### Query-3: To bring out the books data using the sequence information.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-books-Q4.PNG)
+
+### Query-4: To show the books information using the instock filter.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-books-Q5.PNG)
+
+### Query-5: To retrieve the books data that are out of stock.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-books-Q6.PNG)
 
 
