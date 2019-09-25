@@ -12,9 +12,26 @@
 4. After this,from the Queries option open the page and write the queries accordingly
 5. All data of the films dataset will be loaded.
 
-# Creating the collection and editing the schema file.
+### Creating the collection and editing the schema file.
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-1.PNG)
 
+### The schema file.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-2.PNG)
+
+### Query-1: To list out the movies with the genre as action from the films dataset.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-films-Q1.PNG)
+
+### Query-2: To show the movie name, director name and genre by using the date filter.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-films-Q2.PNG)
+
+### Query-3: To retrieve and display the movie name, director name and genre information of the movies by using the filter directed by David and the animation genre.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-films-Q3.PNG)
+
+### Query-4: To run a query by filtering the data using movie name and the release date.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-films-Q4.PNG)
+
+### Query-5: To retrieve the movies information with the movie names containing Harry in it.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP6/bdp%20icp6/bdpicp6-films-Q5.PNG)
 
 
 
