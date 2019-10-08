@@ -42,5 +42,8 @@
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/8.JPG)
 
 ## QUERY-4 :
+
+* Query to display employee id, department, job title, manager id for all the team leads in the table.
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/9.JPG)
 
