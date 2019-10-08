@@ -31,6 +31,8 @@
 
 ## QUERY-2 :
 
+* Query to display employee information where salary>=20000
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/7.JPG)
 
 ## QUERY-3 :
