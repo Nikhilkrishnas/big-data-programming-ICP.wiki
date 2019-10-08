@@ -32,3 +32,6 @@
 ## QUERY-3 :
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/8.JPG)
 
+## QUERY-4 :
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/9.JPG)
+
