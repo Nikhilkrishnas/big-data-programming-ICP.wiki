@@ -1,6 +1,6 @@
-## Name : Anusha Jasti
+## Name : Nikhil Shravan Krishna Sanka 
 
-## Class ID : 10
+## Class ID : 23
 
 ## Aim :
 1. Create a Keyspace 'test'.
