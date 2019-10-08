@@ -8,7 +8,7 @@
 
 ## Procedure :
 
-* Cassandra Installation :
+###  Cassandra Installation :
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/1.JPG)
 
 * Entering into the cql shell to perform functions by entering the command "cqlsh".
