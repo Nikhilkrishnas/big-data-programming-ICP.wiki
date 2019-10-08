@@ -24,9 +24,13 @@
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/5.JPG)
 
 ## QUERY-1 :
+
+* Query to display employee id and hire date.
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/6.JPG)
 
 ## QUERY-2 :
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/7.JPG)
 
 ## QUERY-3 :
