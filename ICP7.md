@@ -8,7 +8,27 @@
 
 ## Procedure :
 
-* Cassandra Installation and entering into the cql shell to perform functions by entering the command "cqlsh".
+* Cassandra Installation :
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/1.JPG)
+
+* Entering into the cql shell to perform functions by entering the command "cqlsh".
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/Screenshot%20(1).png)
 
+* Creating a keyspace test and then using it to perform queries.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/3.JPG)
+
+* Creating a table with the table name emp1 and the columns inside the table.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/4.JPG)
+
+* Output of the table emp1 after inserting the values.
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/5.JPG)
+
+## QUERY-1 :
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/6.JPG)
+
+## QUERY-2 :
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/7.JPG)
+
+## QUERY-3 :
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/8.JPG)
 
