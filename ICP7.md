@@ -31,11 +31,14 @@
 
 ## QUERY-2 :
 
-* Query to display employee information where salary>=20000
+* Query to display employee information where salary>=20000 as filter.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/7.JPG)
 
 ## QUERY-3 :
+
+* Query to display employee information where salary>=20000 and the employees have been 2 years with the company.
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/ICP7/8.JPG)
 
 ## QUERY-4 :
