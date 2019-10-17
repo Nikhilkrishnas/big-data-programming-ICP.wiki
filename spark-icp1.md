@@ -41,7 +41,7 @@ One can change the " " to "," if their input words are separated by the characte
 
 ## SECONDARY SORTING -
 
-# Secondary Sorting relates to sorting values associated with a key in the reduce phase. Sometimes, it is called value-to-key conversion. The secondary sorting technique will enable us to sort the values (in ascending or descending order) passed to each reducer.
+### Secondary Sorting relates to sorting values associated with a key in the reduce phase. Sometimes, it is called value-to-key conversion. The secondary sorting technique will enable us to sort the values (in ascending or descending order) passed to each reducer.
 
 ## PROGRAM -
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP1/4.JPG)
