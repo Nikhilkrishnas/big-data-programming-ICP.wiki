@@ -39,6 +39,8 @@ One can change the " " to "," if their input words are separated by the characte
 ## INPUT -
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP1/inputfor1st.JPG)
 
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP1/001.jpg)
+
 ## OUTPUT -
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP1/3.JPG)
 
