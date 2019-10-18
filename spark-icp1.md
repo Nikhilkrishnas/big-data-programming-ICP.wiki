@@ -39,6 +39,9 @@ One can change the " " to "," if their input words are separated by the characte
 ## INPUT -
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP1/inputfor1st.JPG)
 
+## OUTPUT -
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP1/3.JPG)
+
 ## SECONDARY SORTING -
 
 ### Secondary Sorting relates to sorting values associated with a key in the reduce phase. Sometimes, it is called value-to-key conversion. The secondary sorting technique will enable us to sort the values (in ascending or descending order) passed to each reducer.
