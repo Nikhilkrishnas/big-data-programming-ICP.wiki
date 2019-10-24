@@ -19,8 +19,31 @@ Write a MapReduce program to perform Merge Sort Algorithm.
 ## Merge Sort :
 
 1. Here we are providing the input in an array and the mergesort() function divides the array into halves based on its middle value and then sorts them in a recursive method. The merge() function sorts the elements in the arrays.
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-2/Nikhil'sICP2/Documentation/1.JPG)
 
 2. The output as a sorted array after we perform the mergesort operation on the input array.
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-2/Nikhil'sICP2/Documentation/2.JPG)
+
+## Depth First Search
+
+1. We define a function DFS is defined with several parameters - starting vertex as well as the entire graph.
+2. DFS0 is defined with elements of each list as well a visited list containing the vertices that are already visited/
+3. Result varies depending upon the starting vertex. 
+4. We will mark the nodes after they have been visited for the first time. When we have reach a dead end it travels back to the previous node to check if any other nodes have been left unvisited.
+
+* The inputs to the graph are given as a list which consists the list of all the neighbouring nodes. When we check an univisted node, we mark it as visited and then move on to the neighbouring nodes that are unvisited. After we visit all the nodes then we start to do the backtracking process.
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-2/Nikhil'sICP2/Documentation/5.JPG)
+
+## OUTPUT : 
+
+In the output, we can see the list of the nodes we have visited in that particular order.
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-2/Nikhil'sICP2/Documentation/6.JPG)
+
+
+
+
 
