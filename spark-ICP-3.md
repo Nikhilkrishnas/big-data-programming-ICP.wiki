@@ -12,6 +12,8 @@ Class ID : 23
 
 ### 1. Importing the dataset and creating data frames directly on import.
 
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-3/ICP3/ICP3/Documentation/importing%20dataset%20and%20creating%20dataframes.PNG)
+
 ### 2. Saving the data into file.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-3/ICP3/ICP3/Documentation/saving_data_into_file.JPG) 
