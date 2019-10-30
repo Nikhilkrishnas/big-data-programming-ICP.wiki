@@ -28,3 +28,15 @@ Class ID : 23
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-3/ICP3/ICP3/Documentation/duplicates_output.JPG)
 
+4. We apply the union operation on the dataset and then order the output by the Country Name alphabetically.
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-3/ICP3/ICP3/Documentation/union.JPG) 
+
+4a. Output of the union operation performed.
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-3/ICP3/ICP3/Documentation/union_output.JPG)
+
+5. Using the Groupby Query based on treatment.
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-3/ICP3/ICP3/Documentation/groupbyquery.JPG)
+
