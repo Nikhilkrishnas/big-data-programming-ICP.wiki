@@ -24,7 +24,7 @@ Class ID : 23
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-3/ICP3/ICP3/Documentation/duplicates.JPG)
 
-3a. Output after deleting the duplicate records.
+3a. Output after checking for the duplicate records. It displays the count of the number of times the record has been repeated.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-3/ICP3/ICP3/Documentation/duplicates_output.JPG)
 
