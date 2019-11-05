@@ -58,7 +58,27 @@ Class ID : 23
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-4/bdpsparkicp4/wordcountcmdinput.PNG)
 
+## OUTPUT : 
+
 * Lines typed as input in the terminal which is running the netcat server will be counted and printed as output every second.
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-4/bdpsparkicp4/wordcountoutput.PNG)
+
+## BONUS : 
+
+* Spark Streaming for Character Frequency using TCP Socket:
+
+* In this part of the ICP, we count the individual character number.
+
+# INPUT : 
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-4/bdpsparkicp4/characterfreqprog.PNG)
+
+* Initially, we start the port 6000 using the netcat command in cmd and then execute the characterfreq.py program.
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-4/bdpsparkicp4/characterfreqcmdinput.PNG)
+
+## OUTPUT : 
+
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-4/bdpsparkicp4/characterfreqoutput.PNG)
 
