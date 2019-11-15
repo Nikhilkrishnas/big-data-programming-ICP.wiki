@@ -60,7 +60,7 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 
 ### output
 
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-5/Documentation/7*8o.JPG)
+![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-5/Documentation/7%268o.JPG)
 
 
 ### 9.Vertex in-Degree
