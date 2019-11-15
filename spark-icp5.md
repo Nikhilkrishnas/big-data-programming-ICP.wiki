@@ -39,7 +39,7 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 
 ### output
 
-![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-5/Documentation/4o.JPG)
+![](![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-5/Documentation/4o.JPG))
 
 ### 6.Create vertices
 
