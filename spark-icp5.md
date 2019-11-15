@@ -13,11 +13,15 @@
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-5/Documentation/1o.JPG)
 
 
+### 2.Concatenate chunks into list & convert to DataFrame
+
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-5/Documentation/2.JPG)
 
 ### output
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-5/Documentation/2o.JPG)
+
+### 3.Remove duplicates
 
 
 ![](https://github.com/Nikhilkrishnas/big-data-programming-ICP/blob/master/SPARK-ICP-5/Documentation/3.JPG)
