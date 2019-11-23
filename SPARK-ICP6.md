@@ -8,7 +8,7 @@ ICP6
 
 ## 1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP6/Documentation/1.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-6/Documentation/1.JPG)
 
 ## output:
 
