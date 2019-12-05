@@ -22,7 +22,7 @@ ICP7
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/2.JPG)
 
-### output:
+### Output:
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/3.JPG)
 
@@ -30,7 +30,7 @@ ICP7
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/4.JPG)
 
-### output
+### Output
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/5.JPG)
 
@@ -38,20 +38,20 @@ ICP7
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/6.JPG)
 
-### output
+### Output
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/7.JPG)
 
-### decision tree
+### Decision tree
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/8.JPG)
 
-### output
+### Output
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/9.JPG)
 
-
-### linear regression
+## Part 3
+### Linear regression
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/10.JPG)
 
@@ -59,7 +59,7 @@ ICP7
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/11.JPG)
 
-### logistic regression
+### Logistic regression
 
 ![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/12.JPG)
 
