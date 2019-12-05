@@ -8,63 +8,63 @@ ICP7
 
 ### Input:Adult.csv
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/1.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/1.JPG)
 
 ### Input :car.csv
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/car.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/car.JPG)
 
 ### Input :diabetes
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/diabetes.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/diabetes.JPG)
 
 ### a.Random forest
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/2.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/2.JPG)
 
 ### output:
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/3.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/3.JPG)
 
 ### b.Naive bayes
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/4.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/4.JPG)
 
 ### output
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/5.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/5.JPG)
 
 ### c.K means
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/6.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/6.JPG)
 
 ### output
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/7.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/7.JPG)
 
 ### decision tree
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/8.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/8.JPG)
 
 ### output
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/9.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/9.JPG)
 
 
 ### linear regression
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/10.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/10.JPG)
 
 ### output
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/11.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/11.JPG)
 
 ### logistic regression
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/12.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/12.JPG)
 
 ### output
 
-![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK/ICP7/Documentation/13.JPG)
+![](https://github.com/Nikhilkrishnas/Big-data-programming-ICP/blob/master/SPARK-ICP-7/Documentation/13.JPG)
 
 
